@@ -1,6 +1,6 @@
 # Interesting Queries
 
-A selection of queries from the [LeetCode SQL 50](https://leetcode.com/studyplan/top-sql-50/) challenge that I found particularly interesting — either because they introduced a new pattern, had a non-obvious approach, or taught me something I hadn't seen before.
+A selection of queries from the [LeetCode SQL 50](https://leetcode.com/studyplan/top-sql-50/) challenge that I found particularly interesting either because they introduced a new pattern, had a non-obvious approach, or taught me something I hadn't seen before.
 
 ---
 

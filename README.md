@@ -1,6 +1,6 @@
 # SQL Studies
 
-This repository documents my SQL learning journey — from core fundamentals to advanced analytical patterns. Below is a breakdown of what I covered in each topic, along with a selection of queries I found particularly interesting during practice.
+This repository documents my SQL learning journey from core fundamentals to advanced analytical patterns. Below is a breakdown of what I covered in each topic, along with a selection of queries I found particularly interesting during practice.
 
 ---
 
